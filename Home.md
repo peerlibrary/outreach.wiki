@@ -1,1 +1,1 @@
-Welcome to the outreach wiki!
+See the list on the right for all wiki pages.
