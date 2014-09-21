@@ -125,7 +125,7 @@ The Freedom to Innovate Summit
 * 14-15 December 2014
 * Cambridge, MA
 
-31th Chaos Communication Congress
+[31th Chaos Communication Congress](https://events.ccc.de/congress/2014/wiki/Main_Page)
 * 27-30 December 2014
 * Hamburg, Germany
 
