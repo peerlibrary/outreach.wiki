@@ -1,0 +1,141 @@
+Meteor Hackathon	
+* 29-30 June 2013
+* San Francisco, CA
+* Attending: yes
+
+Creative Commons Summit 2013
+* 21-24 August 2013
+* Buenos Aires, Argentina
+* Attending: yes
+
+Open Knowledge Conference
+* 16-28 September 2013
+* Geneva, Switzerland
+* Attending: yes
+
+Mozilla Festival 2013
+* 25-27 October 2013
+* London, UK
+* Attending: yes
+
+Aaron Swartz Memorial Hackathon
+* 8-10 November 2013
+* San Francisco, CA
+* Attending: yes
+
+Berlin 11
+* 18 November 2013
+* Berlin, Germany
+* Attending: no
+
+LibrePlanet
+* 22-23 March 2014
+* Cambridge, MA
+* Attending: yes
+
+code4lib 2014
+* 24-27 March 2014
+* Raleigh, NC
+* Attending: no
+
+Reinventing scholarly peer-review
+* 15-16 May 2014	
+* Washington DC
+* Attending: yes
+
+iAnnotate
+* 3-6 April 2014
+* San Francisco, CA
+* Attending: yes
+
+Open Source Bridge 2014
+* 24-27 June 2014
+* Portland, OR
+* Attending: yes
+
+csv,conf	
+* 15 July 2014
+* Berlin, Germany
+* Attending: yes	
+
+Open Knowledge Festival 2014
+* 15-17 July 2014
+* Berlin, Germany
+* Attending: yes	
+
+OKFest Open Science
+* 18 July 2014
+* Berlin, Germany
+* Attending: yes	
+
+Open Scholarship Weekend	
+* 19-20 July 2014
+* London, UK
+* Attending: yes	
+
+code4lib NorCal 2014
+* 28 July 2014
+* San Mateo, CA
+* Attending: yes	
+
+Wikimania 2014
+* 6-10 August 2014
+* London, UK
+* Attending: yes	
+
+[Techno Activism 3rd Monday](https://wiki.openitp.org/events:techno-activism_3rd_mondays:san_fran)
+* Every 3rd Monday
+* San Francisco, CA
+* Attending: yes	 (15 September 2014)
+
+[Digital Publishing Innovation Summit](http://theinnovationenterprise.com/summits/digital-publishing-innovation-summit-London-2014)
+* 16-17 October 2014
+* London, UK
+* Attending: no
+
+[Knowledge Federation: Collaboration for Impact](http://www.knowledgefederation.org/Main_Page)
+* 19-22 October 2014
+* Dubrovnik, Croatia
+* Attending: no
+
+Mozilla Festival 2014
+* 24-26 October 2014
+* London, UK
+
+[Google Summer of Code Mentor Summit 2014](https://sites.google.com/site/gsocmentorsummitstudentreunion/)
+* 23-26 October, 2014
+* San Jose, California
+* Attending: Mitar has a spot, but it overlaps with Mozilla Festival
+* Deadline 29 September 2014 to [propose and vote on sessions](https://www.google.com/moderator/#16/e=215988) (we should propose early so that people have time to vote)
+
+OpenCon 2014
+* 15-17 November 2014
+* Washington, DC
+* Attending: yes	
+
+Shaking it up: how to thrive in – and change – the research ecosystem
+* 23-24 November 2015
+* Cambridge, MA
+
+[2014 Research Transparency Forum](http://bitss.org/2014/09/10/2014-transparency-forum/)
+* 11-12 December 2014
+* Berkeley, CA
+
+The Freedom to Innovate Summit
+* 14-15 December 2014
+* Cambridge, MA
+
+31th Chaos Communication Congress
+* 27-30 December 2014
+* Hamburg, Germany
+
+code4lib 2015
+* 9-12 February 2015
+* Portland, OR
+		
+The Allied Media Conference
+* June 2015							
+
+[CERN Workshop on Innovations in Scholarly Communication](http://indico.cern.ch/event/332370/)
+* 17-19 June 2015
+* Geneva, Switzerland
