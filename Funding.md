@@ -1,0 +1,29 @@
+_List of various options to obtain funding, grants, awards, etc. If you know any, please add it and open [a ticket](https://github.com/peerlibrary/outreach/issues/new)._
+
+We can currently apply as individuals, as informal group, or through UC Berkeley.
+
+Research Coordination Networks
+* https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=11691
+
+Software Infrastructure for Sustained Innovation
+* Deadline: February 3, 2014
+* https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504865
+
+Computing Education for the 21st Century
+* Deadline: March 18, 2014
+* https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=503582
+
+Science of Science and Innovation Policy
+* Deadline: September 9, 2014
+* https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=501084
+
+CISE Research Infrastructure
+* Deadline: October 7, 2014
+* https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=12810
+
+Scientific Library Services and Information Systems
+* http://www.dfg.de/en/research_funding/programmes/infrastructure/lis/funding_opportunities/index.html
+
+Big Ideas @ Berkeley
+* Deadline: November 13, 2014
+* http://bigideas.berkeley.edu/
