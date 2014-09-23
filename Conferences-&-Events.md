@@ -102,6 +102,10 @@ Mozilla Festival 2014
 * 24-26 October 2014
 * London, UK
 
+[Open research data: the future of science](http://library2.epfl.ch/conf/opendata)
+* 28 October 2014
+* Lausanne, Switzerland
+
 [Google Summer of Code Mentor Summit 2014](https://sites.google.com/site/gsocmentorsummitstudentreunion/)
 * 23-26 October, 2014
 * San Jose, California
@@ -128,6 +132,10 @@ The Freedom to Innovate Summit
 [31th Chaos Communication Congress](https://events.ccc.de/congress/2014/wiki/Main_Page)
 * 27-30 December 2014
 * Hamburg, Germany
+
+[FORCE2015](https://www.force11.org/meetings/force2015) (Successor of Beyond the PDF conference)
+* 12-13 January 2015
+* Oxford, UK
 
 code4lib 2015
 * 9-12 February 2015
