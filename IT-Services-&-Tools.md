@@ -1,4 +1,4 @@
-_IT Services & Tools we use for PeerLibrary development and are available for everyone to make development, coordination, and organization easier. Use them and request some more, if you believe there is a great tool which could help us in working on PeerLibrary and its community better._
+_IT Services & Tools we use for PeerLibrary and are available for everyone to make their life easier. Use them and request some more, if you believe there is a great tool which could help us in working on PeerLibrary and its community better._
 
 PeerLibrary itself
 * Group pages can be used like Facebook groups
