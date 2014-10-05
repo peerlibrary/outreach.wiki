@@ -105,11 +105,12 @@ Mozilla Festival 2014
 [Books in Browsers](http://booksinbrowsers.org/)
 * 23-24 October 2014
 * San Francisco, CA
+* Attending: yes
 
 [Google Summer of Code Mentor Summit 2014](https://sites.google.com/site/gsocmentorsummitstudentreunion/)
 * 23-26 October, 2014
 * San Jose, California
-* Attending: Mitar has a spot, but it overlaps with Mozilla Festival
+* Attending: Mitar has a spot, but it overlaps with Mozilla Festival and Books in Browsers
 * Deadline 29 September 2014 to [propose and vote on sessions](https://www.google.com/moderator/#16/e=215988) (we should propose early so that people have time to vote)
 
 [Open research data: the future of science](http://library2.epfl.ch/conf/opendata)
