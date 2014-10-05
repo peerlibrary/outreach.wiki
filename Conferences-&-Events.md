@@ -117,6 +117,10 @@ Mozilla Festival 2014
 * 28 October 2014
 * Lausanne, Switzerland
 
+[The Post-Digital Scholar Conference](http://hybridpublishing.org/postdigital-scholar-conference/)
+* 12-14 November 2014
+* Lüneburg, Germany
+
 OpenCon 2014
 * 15-17 November 2014
 * Washington, DC
