@@ -1,4 +1,5 @@
 BEFORE GOING PUBLIC:
+
 1.	MVP
 -	Solve technical issues - reach milestones
 -	Optimize workflow
