@@ -30,15 +30,15 @@ Channels:
 2.	Prepare press kit and other assets for a wider public/journalists
 Prepare a general public presentation
 Create a very short version, adapted for journalists and wider public (focus on benefits and values that matter to **them** directly)
-* o	Clear and brief – text, presentation and video that show: 
+* Clear and brief – text, presentation and video that show: 
 How PL makes your life easier, 
 How to use PL, 
 Why it’s important, 
-* o	“Pitch” 1-2 minutes long - Must be clear enough to use anywhere.
-* o	Voice: simple,  straight-forward
-* 3.	Contact Journalists 
-* o	Make a list of contacts and how to reach them (I guess those who write about education and science would be most interested)
-* o	 Start talking to them before launch (show demo, ask for opinion) 
+* “Pitch” 1-2 minutes long - Must be clear enough to use anywhere.
+* Voice: simple,  straight-forward
+3.	Contact Journalists 
+* Make a list of contacts and how to reach them (I guess those who write about education and science would be most interested)
+* Start talking to them before launch (show demo, ask for opinion) 
 
 # READY FOR LAUNCH
 -	Put together an email with newest assets/press kit for journalists – send to all interested
