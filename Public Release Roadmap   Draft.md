@@ -1,4 +1,4 @@
-BEFORE GOING PUBLIC:
+# BEFORE GOING PUBLIC:
 
 MVP
 * Solve technical issues - reach milestones
