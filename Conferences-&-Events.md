@@ -38,6 +38,11 @@ code4lib 2014
 * Raleigh, NC
 * Attending: no
 
+[Current Research Information Systems 2014](http://www.cris2014.org/)
+* 13–15 May 2014
+* Rome, Italy
+* Attending: no
+
 Reinventing scholarly peer-review
 * 15-16 May 2014	
 * Washington DC
