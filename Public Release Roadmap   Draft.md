@@ -31,9 +31,9 @@ Channels:
 Prepare a general public presentation
 Create a very short version, adapted for journalists and wider public (focus on benefits and values that matter to **them** directly)
 * o	Clear and brief – text, presentation and video that show: 
-* * * - how PL makes your life easier, 
-* * * - how to use PL, 
-* * * - why it’s important, 
+How PL makes your life easier, 
+How to use PL, 
+Why it’s important, 
 * o	“Pitch” 1-2 minutes long - Must be clear enough to use anywhere.
 * o	Voice: simple,  straight-forward
 * 3.	Contact Journalists 
