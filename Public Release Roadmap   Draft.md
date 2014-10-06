@@ -1,12 +1,12 @@
 BEFORE GOING PUBLIC:
 
 1.	MVP
--	Solve technical issues - reach milestones
--	Optimize workflow
--	Test for usability: in-house + other users in all target groups (researchers, scholars, general public)
--	Prepare final version 
--	Test again with all target groups
--	Make last fixes to create a final-final version :)
+* Solve technical issues - reach milestones
+* Optimize workflow
+* Test for usability: in-house + other users in all target groups (researchers, scholars, general public)
+* Prepare final version 
+* Test again with all target groups
+* Make last fixes to create a final-final version :)
 
 2.	TALK TO PARTNERS/CONTENT CREATORS: EDUCATORS, RESEARCHERS, SCHOLARS, SCIENTISTS
 -	Collaborate in early stages – to test and discuss usability
