@@ -23,6 +23,7 @@ Channels:
 * Journalists (online science magazines etc.)
  
 # IN THE MEANTIME
+
 1.	Keep building PL community.
 * Be super active on all communication channels.
 * Tell people about PL’s vision and show how hard we are working to make it happen. Accept suggestions, raise questions, and do our best to answer them. Build a community of people who want open access to science.
