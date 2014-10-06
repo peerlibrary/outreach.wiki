@@ -39,7 +39,7 @@ o	Voice: simple,  straight-forward
 3.	Contact Journalists 
 o	Make a list of contacts and how to reach them (I guess those who write about education and science would be most interested)
 o	 Start talking to them before launch (show demo, ask for opinion) 
-# WHEN READY FOR LAUNCH
+# READY FOR LAUNCH
 -	Put together an email with newest assets/press kit for journalists – send to all interested
 -	Prepare a separate PR (Hello, science!)  for all PL channels that have been used until this point (blog, FB, twitter, etc.)
 
