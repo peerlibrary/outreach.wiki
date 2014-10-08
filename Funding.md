@@ -2,7 +2,7 @@ _List of various options to obtain funding, grants, awards, etc. If you know any
 
 We can currently apply as individuals, as informal group, or through UC Berkeley.
 
-== Calls ==
+## Calls ##
 
 Research Coordination Networks
 * https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=11691
@@ -30,7 +30,7 @@ Big Ideas @ Berkeley
 * Deadline: November 13, 2014
 * http://bigideas.berkeley.edu/
 
-== Foundations and other funding organizations ==
+## Foundations and other funding organizations ##
 
 * [Alfred P. Sloan Foundation](http://www.sloan.org/major-program-areas/digital-information-technology/scholarly-communication/)
 * [MacArthur Foundation](http://www.macfound.org/programs/learning/)
