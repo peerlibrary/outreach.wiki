@@ -4,6 +4,7 @@ We can currently apply as individuals, as informal group, or through UC Berkeley
 
 ## Calls ##
 XPrize Global Learning
+
 *http://www.xprize.org/grand-challenges/learning
 *registration: http://learning.xprize.org/about/registration
 
