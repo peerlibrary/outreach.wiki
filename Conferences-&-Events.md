@@ -154,7 +154,11 @@ The Freedom to Innovate Summit
 code4lib 2015
 * 9-12 February 2015
 * Portland, OR
-		
+
+LibrePlanet
+* 21-22 March 2015
+* Cambridge, MA
+
 The Allied Media Conference
 * June 2015							
 
