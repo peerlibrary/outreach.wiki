@@ -1,27 +1,27 @@
 Meteor Hackathon	
 * 29-30 June 2013
 * San Francisco, CA
-* Attending: yes
+* Attending: Mitar
 
 Creative Commons Summit 2013
 * 21-24 August 2013
 * Buenos Aires, Argentina
-* Attending: yes
+* Attending: Mitar
 
 Open Knowledge Conference
 * 16-28 September 2013
 * Geneva, Switzerland
-* Attending: yes
+* Attending: Mitar
 
 Mozilla Festival 2013
 * 25-27 October 2013
 * London, UK
-* Attending: yes
+* Attending: Mitar
 
 Aaron Swartz Memorial Hackathon
 * 8-10 November 2013
 * San Francisco, CA
-* Attending: yes
+* Attending: Mitar
 
 Berlin 11
 * 18 November 2013
@@ -31,7 +31,7 @@ Berlin 11
 LibrePlanet
 * 22-23 March 2014
 * Cambridge, MA
-* Attending: yes
+* Attending: Mitar
 
 code4lib 2014
 * 24-27 March 2014
@@ -46,52 +46,52 @@ code4lib 2014
 Reinventing scholarly peer-review
 * 15-16 May 2014	
 * Washington DC
-* Attending: yes
+* Attending: Mitar
 
 iAnnotate
 * 3-6 April 2014
 * San Francisco, CA
-* Attending: yes
+* Attending: Mitar
 
 Open Source Bridge 2014
 * 24-27 June 2014
 * Portland, OR
-* Attending: yes
+* Attending: Mitar
 
 csv,conf	
 * 15 July 2014
 * Berlin, Germany
-* Attending: yes	
+* Attending: Mitar	
 
 Open Knowledge Festival 2014
 * 15-17 July 2014
 * Berlin, Germany
-* Attending: yes	
+* Attending: Mitar	
 
 OKFest Open Science
 * 18 July 2014
 * Berlin, Germany
-* Attending: yes	
+* Attending: Mitar	
 
 Open Scholarship Weekend	
 * 19-20 July 2014
 * London, UK
-* Attending: yes	
+* Attending: Mitar	
 
 code4lib NorCal 2014
 * 28 July 2014
 * San Mateo, CA
-* Attending: yes	
+* Attending: Mitar	
 
 Wikimania 2014
 * 6-10 August 2014
 * London, UK
-* Attending: yes	
+* Attending: Mitar	
 
 [Techno Activism 3rd Monday](https://wiki.openitp.org/events:techno-activism_3rd_mondays:san_fran)
 * Every 3rd Monday
 * San Francisco, CA
-* Attending: yes	 (15 September 2014)
+* Attending: Mitar	 (15 September 2014)
 
 [Digital Publishing Innovation Summit](http://theinnovationenterprise.com/summits/digital-publishing-innovation-summit-London-2014)
 * 16-17 October 2014
@@ -110,7 +110,7 @@ Mozilla Festival 2014
 [Books in Browsers](http://booksinbrowsers.org/)
 * 23-24 October 2014
 * San Francisco, CA
-* Attending: yes
+* Attending: Mitar
 
 [Google Summer of Code Mentor Summit 2014](https://sites.google.com/site/gsocmentorsummitstudentreunion/)
 * 23-26 October, 2014
@@ -129,7 +129,7 @@ Mozilla Festival 2014
 OpenCon 2014
 * 15-17 November 2014
 * Washington, DC
-* Attending: yes	
+* Attending: Mitar	
 
 Shaking it up: how to thrive in – and change – the research ecosystem
 * 23-24 November 2015
