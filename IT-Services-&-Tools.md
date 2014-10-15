@@ -35,4 +35,7 @@ Blog
 Twitter
 * https://twitter.com/PeerLibrary
 
+Facebook
+* https://www.facebook.com/PeerLibrary
+
 _TODO: Add UptimeRobot and Status.io_
