@@ -131,7 +131,7 @@ OpenCon 2014
 * Washington, DC
 * Attending: Mitar	
 
-Shaking it up: how to thrive in – and change – the research ecosystem
+[Shaking it up: how to thrive in – and change – the research ecosystem](http://www.digital-science.com/events/shaking-it-up-how-to-thrive-in-and-change-the-research-ecosystem)
 * 23-24 November 2015
 * Cambridge, MA
 
