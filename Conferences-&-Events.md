@@ -1,12 +1,12 @@
 Meteor Hackathon	
 * 29-30 June 2013
 * San Francisco, CA
-* Attending: Mitar
+* Attending: Mitar, Tony
 
 Creative Commons Summit 2013
 * 21-24 August 2013
 * Buenos Aires, Argentina
-* Attending: Mitar
+* Attending: Mitar, Angelica
 
 Open Knowledge Conference
 * 16-28 September 2013
@@ -31,7 +31,7 @@ Berlin 11
 LibrePlanet
 * 22-23 March 2014
 * Cambridge, MA
-* Attending: Mitar
+* Attending: Mitar, Rodrigo
 
 code4lib 2014
 * 24-27 March 2014
@@ -51,7 +51,7 @@ Reinventing scholarly peer-review
 iAnnotate
 * 3-6 April 2014
 * San Francisco, CA
-* Attending: Mitar
+* Attending: Mitar, Rodrigo
 
 Open Source Bridge 2014
 * 24-27 June 2014
@@ -81,7 +81,7 @@ Open Scholarship Weekend
 code4lib NorCal 2014
 * 28 July 2014
 * San Mateo, CA
-* Attending: Mitar	
+* Attending: Rodrigo, Tony	
 
 Wikimania 2014
 * 6-10 August 2014
@@ -91,7 +91,7 @@ Wikimania 2014
 [Techno Activism 3rd Monday](https://wiki.openitp.org/events:techno-activism_3rd_mondays:san_fran)
 * Every 3rd Monday
 * San Francisco, CA
-* Attending: Mitar	 (15 September 2014)
+* Attending: Mitar (15 September 2014)
 
 [Digital Publishing Innovation Summit](http://theinnovationenterprise.com/summits/digital-publishing-innovation-summit-London-2014)
 * 16-17 October 2014
@@ -106,6 +106,7 @@ Wikimania 2014
 Mozilla Festival 2014
 * 24-26 October 2014
 * London, UK
+* Attending: Michael
 
 [Books in Browsers](http://booksinbrowsers.org/)
 * 23-24 October 2014
@@ -115,12 +116,13 @@ Mozilla Festival 2014
 [Google Summer of Code Mentor Summit 2014](https://sites.google.com/site/gsocmentorsummitstudentreunion/)
 * 23-26 October, 2014
 * San Jose, California
-* Attending: Mitar has a spot, but it overlaps with Mozilla Festival and Books in Browsers
+* Attending: Tim
 * Deadline 29 September 2014 to [propose and vote on sessions](https://www.google.com/moderator/#16/e=215988) (we should propose early so that people have time to vote)
 
 [Open research data: the future of science](http://library2.epfl.ch/conf/opendata)
 * 28 October 2014
 * Lausanne, Switzerland
+* Attending: no
 
 Internet Archive's Annual Celebration
 * 28 October 2014
@@ -139,6 +141,7 @@ OpenCon 2014
 [Shaking it up: how to thrive in – and change – the research ecosystem](http://www.digital-science.com/events/shaking-it-up-how-to-thrive-in-and-change-the-research-ecosystem)
 * 23-24 November 2015
 * Cambridge, MA
+* Attending: Mitar
 
 [2014 Research Transparency Forum](http://bitss.org/2014/09/10/2014-transparency-forum/)
 * 11-12 December 2014
