@@ -122,6 +122,11 @@ Mozilla Festival 2014
 * 28 October 2014
 * Lausanne, Switzerland
 
+Internet Archive's Annual Celebration
+* 28 October 2014
+* San Francisco, California
+* [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
+
 [The Post-Digital Scholar Conference](http://hybridpublishing.org/postdigital-scholar-conference/)
 * 12-14 November 2014
 * Lüneburg, Germany
