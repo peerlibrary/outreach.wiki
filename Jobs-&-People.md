@@ -10,5 +10,5 @@
 
 * Outreach.Coordinator = Rachel Wolfsohn
 
-_* **anyone on the team, outreach or dev, can be a conference representative**_
+_**anyone on the team, outreach or dev, can be a conference representative**_
       
