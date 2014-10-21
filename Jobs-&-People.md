@@ -17,6 +17,6 @@
 * Outreach.Blog.fbManager
 
 
-_**anyone on the team, outreach or dev, can be a conference representative...
+_**everyone on the team, outreach or dev, can be a conference representative...all of outreach prepares promo materials...
 if you'd like this title to be listed on this page, let me know**_
       
