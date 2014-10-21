@@ -136,6 +136,7 @@ Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
+* Attending: Rachel (+1 Anyone? Email me.), & ...
 
 Worldwide Meteor Day - SF
 * 6 November 2014
@@ -164,7 +165,7 @@ The Freedom to Innovate Summit
 * 14-15 December 2014
 * Cambridge, MA
 
-[31th Chaos Communication Congress](https://events.ccc.de/congress/2014/wiki/Main_Page)
+[31st Chaos Communication Congress](https://events.ccc.de/congress/2014/wiki/Main_Page)
 * 27-30 December 2014
 * Hamburg, Germany
 
