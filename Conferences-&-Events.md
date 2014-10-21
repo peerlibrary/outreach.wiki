@@ -1,3 +1,5 @@
+Check out our [Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)
+
 Meteor Hackathon	
 * 29-30 June 2013
 * San Francisco, CA
