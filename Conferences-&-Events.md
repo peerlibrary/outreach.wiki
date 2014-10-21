@@ -129,6 +129,11 @@ Internet Archive's Annual Celebration
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
 
+Worldwide Meteor Day - SF
+* 6 November 2014
+* San Francisco, California
+* [RSVP](http://www.meetup.com/Meteor-SFBay/events/214137082/)
+
 [The Post-Digital Scholar Conference](http://hybridpublishing.org/postdigital-scholar-conference/)
 * 12-14 November 2014
 * Lüneburg, Germany
