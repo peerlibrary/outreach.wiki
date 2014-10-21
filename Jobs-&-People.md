@@ -6,4 +6,6 @@
 
 * Outreach.Blog.Writer.1 = Michael Konrad
 
-* Outreach.Funding
+* Outreach.FundingFinder (<name>?)
+
+* Outreach.Coordinator = Rachel Wolfsohn
