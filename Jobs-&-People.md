@@ -8,7 +8,7 @@
 
 * Outreach.FundingFinder (<name>?)
 
-* Outreach.Coordinator = Rachel Wolfsohn
+* Outreach.Coordinator + Outreach.Applier = Rachel Wolfsohn
 
 _**anyone on the team, outreach or dev, can be a conference representative...
 if you'd like this title to be listed on this page, let me know**_
