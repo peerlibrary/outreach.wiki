@@ -136,7 +136,7 @@ Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
-* Attending: Rachel (+1 Anyone? Email me.), & ...
+* Attending: Rachel (+1 Anyone? Email me.), & ...?
 
 Worldwide Meteor Day - SF
 * 6 November 2014
@@ -146,6 +146,7 @@ Worldwide Meteor Day - SF
 [The Post-Digital Scholar Conference](http://hybridpublishing.org/postdigital-scholar-conference/)
 * 12-14 November 2014
 * Lüneburg, Germany
+* Attending: Rachel (via Skype)
 
 OpenCon 2014
 * 15-17 November 2014
@@ -160,6 +161,7 @@ OpenCon 2014
 [2014 Research Transparency Forum](http://bitss.org/2014/09/10/2014-transparency-forum/)
 * 11-12 December 2014
 * Berkeley, CA
+* Attending: Rachel, &...?
 
 The Freedom to Innovate Summit
 * 14-15 December 2014
