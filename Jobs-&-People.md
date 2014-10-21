@@ -1,4 +1,4 @@
-* Outreach.InternalProgressUpdater = Brian Chen
+* Outreach.InternalProgressUpdater + Outreach.LinkedInManager = Brian Chen
 
 * Outreach.Blog.MediaObserver
  
