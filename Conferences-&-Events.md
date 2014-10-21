@@ -103,6 +103,12 @@ Wikimania 2014
 * Dubrovnik, Croatia
 * Attending: no
 
+[Bay Area Open Access Week Event for Generation Open](http://www.eventbrite.com/e/bay-area-open-access-week-event-for-generation-open-tickets-13233113599)
+* 23 October 2014
+* Berkeley, CA
+* Attending: Gary
+
+
 Mozilla Festival 2014
 * 24-26 October 2014
 * London, UK
