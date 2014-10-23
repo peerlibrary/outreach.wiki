@@ -108,7 +108,7 @@ Wikimania 2014
 [Bay Area Open Access Week Event for Generation Open](http://www.eventbrite.com/e/bay-area-open-access-week-event-for-generation-open-tickets-13233113599)
 * 23 October 2014
 * Berkeley, CA
-* Attending: Gary
+* Attending: Gary, Rachel, Mitar?
 
 
 Mozilla Festival 2014
@@ -136,7 +136,7 @@ Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
-* Attending: Rachel (+1 Anyone? Email me.), & ...?
+* Attending: Rachel, Camille
 
 Worldwide Meteor Day - SF
 * 6 November 2014
@@ -178,6 +178,7 @@ The Freedom to Innovate Summit
 code4lib 2015
 * 9-12 February 2015
 * Portland, OR
+* Attending: Rachel, &...?
 
 LibrePlanet
 * 21-22 March 2015
