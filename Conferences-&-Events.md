@@ -1,4 +1,4 @@
-Check out our [Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)
+_We are in process of converting all events to our r[Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)._
 
 Meteor Hackathon	
 * 29-30 June 2013
@@ -108,8 +108,7 @@ Wikimania 2014
 [Bay Area Open Access Week Event for Generation Open](http://www.eventbrite.com/e/bay-area-open-access-week-event-for-generation-open-tickets-13233113599)
 * 23 October 2014
 * Berkeley, CA
-* Attending: Gary, Rachel, Mitar?
-
+* Attending: Gary, Rachel
 
 Mozilla Festival 2014
 * 24-26 October 2014
@@ -136,7 +135,7 @@ Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
-* Attending: Rachel, Camille
+* Attending: Rachel, Camille, Mitar
 
 Worldwide Meteor Day - SF
 * 6 November 2014
