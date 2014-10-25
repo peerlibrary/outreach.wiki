@@ -1,4 +1,4 @@
-_We are in process of converting all events to our [Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)._
+_We are in process of migrating all events to our [Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)._
 
 Meteor Hackathon	
 * 29-30 June 2013
@@ -131,6 +131,11 @@ Mozilla Festival 2014
 * Lausanne, Switzerland
 * Attending: no
 
+[Web Annotation WG meeting](http://www.w3.org/annotation/)
+* 28 October 2014
+* Santa Clara, California
+* Attending: no
+
 Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
@@ -178,6 +183,10 @@ code4lib 2015
 * 9-12 February 2015
 * Portland, OR
 * Attending: Rachel, &...?
+
+[FOSSASIA 2015](http://fossasia.org/)
+* 13-15 March 2015
+* Singapore
 
 LibrePlanet
 * 21-22 March 2015
