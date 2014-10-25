@@ -1,4 +1,4 @@
-''List of regular tasks and people responsible for them. For specific tasks we use [tickets](https://github.com/peerlibrary/outreach/issues).''
+_List of regular tasks and people responsible for them. For specific tasks we use [tickets](https://github.com/peerlibrary/outreach/issues)._
 
 * Outreach.InternalProgressUpdater + Outreach.LinkedInManager = ciaobrian
 
