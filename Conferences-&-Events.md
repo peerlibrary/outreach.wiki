@@ -1,4 +1,4 @@
-_We are in process of converting all events to our r[Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)._
+_We are in process of converting all events to our [Google Calendar](https://www.google.com/calendar/embed?src=2epv52hq5svrn6i4bhckoe4c70@group.calendar.google.com)._
 
 Meteor Hackathon	
 * 29-30 June 2013
