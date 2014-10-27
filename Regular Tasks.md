@@ -14,9 +14,11 @@ _List of regular tasks and people responsible for them. For specific tasks we us
 
 * Outreach.FundingFinder (<name>?)
 
-* Outreach.Blog.MediaObserver
+* Outreach.Blog.Media.Observe&Post
  
-* Outreach.Blog.fbManager
+* Outreach.Blog.Media.fbManager
+
+* Outreach.Research
 
 
 _**everyone on the team, outreach or dev, can be a conference representative...
