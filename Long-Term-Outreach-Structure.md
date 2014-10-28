@@ -21,7 +21,7 @@ Outreach Arenas:
     - Blog Writer
     - Media Observer/fb Poster: This person subscribes to mailing lists and keeps up with the OS/FS/OA      
         community. Then posts interesting or relevant things to fb, and then repost to twitter       
-        automatically. Occasionally brings such things to the blog team.
+        automatically. 
 
 * linked-in (Manager/Maintenance)
 
