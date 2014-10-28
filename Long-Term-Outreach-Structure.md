@@ -19,10 +19,13 @@ Outreach Arenas:
 
 * blog Arena:
     - Blog Writer
+
     - Media Observer/fb Poster: This person subscribes to mailing lists and keeps up with the OS/FS/OA      
         community. Then posts interesting or relevant things to fb, and then repost to twitter       
-        automatically. 
+        automatically. When relevant, bring new tasks to the group- open tickets and add to the calendar.
 
 * linked-in (Manager/Maintenance)
+     -Report relevant page developments, messages, etc., to the team. Post and edit relevant internal 
+        developments to the page.
 
 * research 
