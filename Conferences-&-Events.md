@@ -90,6 +90,11 @@ Wikimania 2014
 * London, UK
 * Attending: Mitar	
 
+[OpenHatch event at CCSF](http://ccsf.openhatch.org/)
+* 13 September 2014
+* San Francisco, CA
+* Attending: Camille, Mitar
+
 [Techno Activism 3rd Monday](https://wiki.openitp.org/events:techno-activism_3rd_mondays:san_fran)
 * Every 3rd Monday
 * San Francisco, CA
@@ -151,6 +156,10 @@ Worldwide Meteor Day - SF
 * 12-14 November 2014
 * Lüneburg, Germany
 * Attending: Rachel (via Skype)
+
+[OpenHatch event at Berkeley](http://berkeley.openhatch.org/)
+* 16 November 2014
+* Berkeley, CA
 
 OpenCon 2014
 * 15-17 November 2014
