@@ -176,7 +176,7 @@ OpenCon 2014
 * Berkeley, CA
 * Attending: Rachel, &...?
 
-The Freedom to Innovate Summit
+[The Freedom to Innovate Summit](http://freedom2innovate.mit.edu/)
 * 14-15 December 2014
 * Cambridge, MA
 
