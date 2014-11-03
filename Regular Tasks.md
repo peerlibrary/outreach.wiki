@@ -1,6 +1,8 @@
 _List of regular tasks and people responsible for them. For specific tasks we use [tickets](https://github.com/peerlibrary/outreach/issues)._
 
 * Outreach.InternalProgressUpdater + Outreach.LinkedInManager = ciaobrian
+ * Creating weekly summaries of activities and sending them to our mailing lists
+ * Adding important points to weekly meeting agenda from those weekly summaries, if there is something we have to discuss in person
 
 * Outreach.Blog.Writer.1 + Outreach.Applier = michaelkonrad
 
