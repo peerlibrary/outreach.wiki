@@ -147,6 +147,11 @@ Internet Archive's Annual Celebration
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
 * Attending: Rachel, Camille, Mitar
 
+KangasCon 2014
+* 2 November 2014
+* Berkeley, California
+* Attending: Mitar
+
 Worldwide Meteor Day - SF
 * 6 November 2014
 * San Francisco, California
@@ -165,6 +170,10 @@ OpenCon 2014
 * 15-17 November 2014
 * Washington, DC
 * Attending: Mitar	
+
+[2014 Nonprofit Software Development Summit](https://aspirationtech.org/events/devsummit14)
+* 17-19 November 2014
+* Oakland, California
 
 [Shaking it up: how to thrive in – and change – the research ecosystem](http://www.digital-science.com/events/shaking-it-up-how-to-thrive-in-and-change-the-research-ecosystem)
 * 23-24 November 2015
