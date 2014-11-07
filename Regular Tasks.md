@@ -15,7 +15,7 @@ _List of regular tasks and people responsible for them. For specific tasks we us
 
 * Outreach.Video = subjective ; = mitar ; = camillevilla
 
-**WE NEED MORE:** 
+**WE NEED:** 
 
 * Outreach.FundingFinder 
 
