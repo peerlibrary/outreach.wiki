@@ -6,7 +6,8 @@ _List of regular tasks and people responsible for them. For specific tasks we us
 
 * Outreach.Blog.Writer.1 + Outreach.Applier = michaelkonrad
 
-* Outreach.Coordinator + Outreach.Applier = raaswol
+* Outreach.Coordinator + Outreach.Applier + Outreach.FundingFinder + Outreach.Research
+ = raaswol
 
 * Outreach.Planning = Klarster
 
@@ -14,7 +15,9 @@ _List of regular tasks and people responsible for them. For specific tasks we us
 
 * Outreach.Video = subjective ; = mitar ; = camillevilla
 
-* Outreach.FundingFinder (<name>?)
+**WE NEED MORE:** 
+
+* Outreach.FundingFinder 
 
 * Outreach.Blog.Media.Observe&Post
  
