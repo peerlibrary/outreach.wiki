@@ -145,7 +145,7 @@ Internet Archive's Annual Celebration
 * 28 October 2014
 * San Francisco, California
 * [RSVP](https://docs.google.com/forms/d/13vNhV6qPw96x0Y--x-VTj2er4QVABxcmaSDrUSo-wjQ/viewform)
-* Attending: Rachel, Camille, Mitar
+* Attending: Rachel, Mitar
 
 KangasCon 2014
 * 2 November 2014
