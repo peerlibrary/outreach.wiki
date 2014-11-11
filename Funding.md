@@ -61,3 +61,5 @@ http://startl.org/blog/2011/10/21/2012-milken-penngse-education-business-plan-co
 http://www.socialimpactexchange.org/exchange/our-initiatives/business-plan-competition
 http://studentcompetitions.com/competitions/nokia%E2%80%99s-calling-all-innovators
 http://www.hamiltonproject.org/
+
+http://kaporcenter.org - Mitch Kapor is very interested in education, particularly science education. He also happens to be just down the street from Cal. 
