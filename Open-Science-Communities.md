@@ -9,6 +9,7 @@ _List of open science communities. Feel free to add any which we should follow a
 * https://lists.wikimedia.org/mailman/listinfo/openaccess
 * https://outreach.wikimedia.org/wiki/GLAM/Newsletter
 * https://lists.wikimedia.org/mailman/listinfo/wikimediareference-l
+* http://www.eifl.net/mailman/listinfo/eifloa
 
 ## Facebook ##
 
