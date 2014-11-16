@@ -44,22 +44,22 @@ Big Ideas @ Berkeley
 * [Ford Foundation](http://www.fordfoundation.org/Grants)
 * [Gordon and Betty Moore Foundation](http://www.moore.org/programs/science/special-projects)
 * [Center for Open Science](http://centerforopenscience.org/grants/)
+* [Simons Foundation](http://www.simonsfoundation.org/)
 
 **_potential_ funding sources...let's look into these further**
-https://www.ashoka.org/nominate
-http://www.challenge.gov/list/
-http://www.omidyar.com/
-http://www.moore.org/
-https://ga.berkeley.edu/funding/application-process
-http://www.skollfoundation.org/about/skoll-awards/
-http://globalchallenge.mit.edu/competition/how-to-enter
-https://unltd.org.uk/see-change-current-opportunities/
-https://unltd.org.uk/2013/07/26/leading-the-change/
-http://www.dellchallenge.org/#/home
-http://vodafone-us.com/wireless-innovation-project/
-http://startl.org/blog/2011/10/21/2012-milken-penngse-education-business-plan-competition-now-accepting-submissions/
-http://www.socialimpactexchange.org/exchange/our-initiatives/business-plan-competition
-http://studentcompetitions.com/competitions/nokia%E2%80%99s-calling-all-innovators
-http://www.hamiltonproject.org/
 
-http://kaporcenter.org - Mitch Kapor is very interested in education, particularly science education. He also happens to be just down the street from Cal. 
+* https://www.ashoka.org/nominate
+* http://www.challenge.gov/list/
+* http://www.omidyar.com/
+* https://ga.berkeley.edu/funding/application-process
+* http://www.skollfoundation.org/about/skoll-awards/
+* http://globalchallenge.mit.edu/competition/how-to-enter
+* https://unltd.org.uk/see-change-current-opportunities/
+* https://unltd.org.uk/2013/07/26/leading-the-change/
+* http://www.dellchallenge.org/#/home
+* http://vodafone-us.com/wireless-innovation-project/
+* http://startl.org/blog/2011/10/21/2012-milken-penngse-education-business-plan-competition-now-accepting-submissions/
+* http://www.socialimpactexchange.org/exchange/our-initiatives/business-plan-competition
+* http://studentcompetitions.com/competitions/nokia%E2%80%99s-calling-all-innovators
+* http://www.hamiltonproject.org/
+* http://kaporcenter.org - Mitch Kapor is very interested in education, particularly science education. He also happens to be just down the street from Cal. 
