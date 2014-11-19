@@ -210,6 +210,10 @@ LibrePlanet
 * 21-22 March 2015
 * Cambridge, MA
 
+[SPARC-COAR conference](http://www.sparc.arl.org/events/joint-sparc-coar-conference)
+* 14-16 April 2015
+* Porto, Portugal
+
 [Advancing Research Communication & Scholarship](http://commons.pacificu.edu/arcs/)
 * 26-28 April 2015
 * Philadelphia, PA
