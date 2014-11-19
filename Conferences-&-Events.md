@@ -210,6 +210,10 @@ LibrePlanet
 * 21-22 March 2015
 * Cambridge, MA
 
+[Advancing Research Communication & Scholarship](http://commons.pacificu.edu/arcs/)
+* 26-28 April 2015
+* Philadelphia, PA
+
 The Allied Media Conference
 * June 2015							
 
