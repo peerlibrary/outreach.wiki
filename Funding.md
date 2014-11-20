@@ -3,6 +3,7 @@ _List of various options to obtain funding, grants, awards, etc. If you know any
 We can currently apply as individuals, as informal group, or through UC Berkeley.
 
 ## Calls ##
+
 XPrize Global Learning
 
 * http://www.xprize.org/grand-challenges/learning
@@ -13,6 +14,10 @@ Research Coordination Networks
 
 Scientific Library Services and Information Systems
 * http://www.dfg.de/en/research_funding/programmes/infrastructure/lis/funding_opportunities/index.html
+
+Antonio Pizzigati Prize for Software in the Public Interest
+* http://www.tides.org/impact/awards-prizes/pizzigati-prize/
+* deadline: December 15 2014
 
 ## Foundations and other funding organizations ##
 
