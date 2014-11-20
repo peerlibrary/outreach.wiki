@@ -31,6 +31,7 @@ Antonio Pizzigati Prize for Software in the Public Interest
 * [Center for Open Science](http://centerforopenscience.org/grants/)
 * [Simons Foundation](http://www.simonsfoundation.org/)
 * [Wikimedia Project and Event Grants](https://meta.wikimedia.org/wiki/Grants:PEG)
+ * Instructions for [events](https://blog.wikimedia.org/2014/11/14/get-the-wikimedia-foundation-fund-international-gathering/)
 
 **_potential_ funding sources...let's look into these further**
 
