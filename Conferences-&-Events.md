@@ -176,9 +176,13 @@ OpenCon 2014
 * Oakland, California
 
 [Shaking it up: how to thrive in – and change – the research ecosystem](http://www.digital-science.com/events/shaking-it-up-how-to-thrive-in-and-change-the-research-ecosystem)
-* 23-24 November 2015
+* 23-24 November 2014
 * Cambridge, MA
 * Attending: Mitar
+
+[ICOA2014: Open access and scientific research: towards new values](http://icoa2014.sciencesconf.org/?lang=en)
+* 27-28 November 2014
+* Tunisia
 
 [2014 Research Transparency Forum](http://bitss.org/2014/09/10/2014-transparency-forum/)
 * 11-12 December 2014
