@@ -30,6 +30,7 @@ Antonio Pizzigati Prize for Software in the Public Interest
 * [Gordon and Betty Moore Foundation](http://www.moore.org/programs/science/special-projects)
 * [Center for Open Science](http://centerforopenscience.org/grants/)
 * [Simons Foundation](http://www.simonsfoundation.org/)
+* [Wikimedia Project and Event Grants](https://meta.wikimedia.org/wiki/Grants:PEG)
 
 **_potential_ funding sources...let's look into these further**
 
