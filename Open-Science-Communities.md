@@ -15,3 +15,4 @@ _List of open science communities. Feel free to add any which we should follow a
 
 * https://www.facebook.com/groups/OpenAccessBerkeley/
 * https://www.facebook.com/groups/499463776745202/
+* http://discuss.okfn.org/category/working-groups/open-science
