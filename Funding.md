@@ -21,6 +21,7 @@ Antonio Pizzigati Prize for Software in the Public Interest
 
 TED Prize
 * http://www.ted.com/participate/ted-prize/nominate
+* nomination opens: January 1 2015
 
 ## Foundations and other funding organizations ##
 
