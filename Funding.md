@@ -19,6 +19,9 @@ Antonio Pizzigati Prize for Software in the Public Interest
 * http://www.tides.org/impact/awards-prizes/pizzigati-prize/
 * deadline: December 15 2014
 
+TED Prize
+* http://www.ted.com/participate/ted-prize/nominate
+
 ## Foundations and other funding organizations ##
 
 * [Alfred P. Sloan Foundation](http://www.sloan.org/major-program-areas/digital-information-technology/scholarly-communication/)
