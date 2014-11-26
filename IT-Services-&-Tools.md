@@ -41,4 +41,7 @@ Facebook
 LinkedIn
 * https://www.linkedin.com/company/peerlibrary
 
+AngelList
+* https://angel.co/peerlibrary
+
 _TODO: Add UptimeRobot and Status.io_
