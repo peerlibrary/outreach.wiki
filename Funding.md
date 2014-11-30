@@ -33,7 +33,7 @@ TED Prize
 * [Ford Foundation](http://www.fordfoundation.org/Grants)
 * [Gordon and Betty Moore Foundation](http://www.moore.org/programs/science/special-projects)
 * [Center for Open Science](http://centerforopenscience.org/grants/)
-* [Simons Foundation](http://www.simonsfoundation.org/)
+* [Simons Foundation](http://www.simonsfoundation.org/): In progress
 * [Wikimedia Project and Event Grants](https://meta.wikimedia.org/wiki/Grants:PEG)
  * Instructions for [events](https://blog.wikimedia.org/2014/11/14/get-the-wikimedia-foundation-fund-international-gathering/)
 
