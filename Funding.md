@@ -25,7 +25,7 @@ TED Prize
 
 ## Foundations and other funding organizations ##
 
-* [Alfred P. Sloan Foundation](http://www.sloan.org/major-program-areas/digital-information-technology/scholarly-communication/)
+* [Alfred P. Sloan Foundation](http://www.sloan.org/major-program-areas/digital-information-technology/scholarly-communication/): In progress
 * [MacArthur Foundation](http://www.macfound.org/programs/learning/)
 * [Open Society Foundations](http://www.opensocietyfoundations.org/grants)
 * [Wellcome Trust](http://www.wellcome.ac.uk/)
