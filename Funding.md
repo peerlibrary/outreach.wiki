@@ -40,6 +40,7 @@ TED Prize
 * [Laura and John Arnold Foundation](http://www.arnoldfoundation.org)
 * [The William and Flora Hewlett Foundation](http://www.hewlett.org/)
 * [Bill & Melinda Gates Foundation](http://www.gatesfoundation.org/)
+ *Global Libraries: http://www.gatesfoundation.org/What-We-Do/Global-Development/Global-Libraries#bodyregion_0_interiorarticle_0
 * [The Calvin K. Kazanjian Economics Foundation](http://www.kazanjian.org/)
 
 **_potential_ funding sources...let's look into these further**
