@@ -36,6 +36,11 @@ TED Prize
 * [Simons Foundation](http://www.simonsfoundation.org/): In progress
 * [Wikimedia Project and Event Grants](https://meta.wikimedia.org/wiki/Grants:PEG)
  * Instructions for [events](https://blog.wikimedia.org/2014/11/14/get-the-wikimedia-foundation-fund-international-gathering/)
+* [The Michelson Twenty Million Minds Foundation](http://www.20mm.org/)
+* [Laura and John Arnold Foundation](http://www.arnoldfoundation.org)
+* [The William and Flora Hewlett Foundation](http://www.hewlett.org/)
+* [Bill & Melinda Gates Foundation](http://www.gatesfoundation.org/)
+* [The Calvin K. Kazanjian Economics Foundation](http://www.kazanjian.org/)
 
 **_potential_ funding sources...let's look into these further**
 
