@@ -23,6 +23,9 @@ TED Prize
 * http://www.ted.com/participate/ted-prize/nominate
 * nomination opens: January 1 2015
 
+Horizon 2020
+* http://ec.europa.eu/programmes/horizon2020/
+
 ## Foundations and other funding organizations ##
 
 * [Alfred P. Sloan Foundation](http://www.sloan.org/major-program-areas/digital-information-technology/scholarly-communication/): In progress
