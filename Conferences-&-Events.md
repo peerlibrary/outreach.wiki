@@ -199,8 +199,8 @@ OpenCon 2014
 * 12-13 January 2015
 * Oxford, UK
 
-SPARC and ACRL Annual Forum --  ALA Midwinter Conference
-* January 31, 2015
+ ALA Midwinter Conference (SPARC and ACRL Annual Forum)
+* January 29 - February 2, 2015 (Jan 31)
 * Chicago, IL
 
 code4lib 2015
