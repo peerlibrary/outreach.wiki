@@ -11,6 +11,7 @@ Responsibilities:
  * If you find some funding opportunity, add it to [the wiki page](https://github.com/peerlibrary/outreach/wiki/Funding) and open a ticket.
  * If you see a discussion where you can join the conversation, join it. If you think rsomebody else from the team should join it, forward to the mailing list and invite the person to join the conversation.
  * If you see the opportunity to mention or promote PeerLibrary, do it.
+ * If you learn about any related project, add a link to it to the list of [related projects](https://github.com/peerlibrary/peerlibrary/wiki/Related-Projects). If you have time, check it out and write a report similar to others (what they are, how we could work together, what good ideas they have). If there some really good idea, open a ticket for it.
 
 Volunteers: @seehafer (add yourself and help so that work can be split)
 
