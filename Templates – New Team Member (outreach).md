@@ -6,19 +6,16 @@ _The template you can use to onboard a new outreach team member._
 http://lists.peerlibrary.org/lists/subscribe/outreach
 
 3. Fill in your bio. Feel free to use myself, as an example. *Be sure to add a list of skills you have/bring to the project.*
-
 https://docs.google.com/a/berkeley.edu/document/d/1_9_pxxMkQKzB67iftP1ax_I53Bisw_1jz9Buzh2Ve-I/edit#
 
 4. Explore outreach tickets, wiki, etc. to get an idea of what you'd like to be involved with if you don't know already. Email me back if we haven't discussed it yet.
-
 https://github.com/peerlibrary/outreach
 
 5. Read our code of conduct or principles.
 
 6. You can like our Facebook page, follow us on Twitter and read our blog if you like:
-
-https://www.facebook.com/PeerLibrary
-https://twitter.com/PeerLibrary
+https://www.facebook.com/PeerLibrary  
+https://twitter.com/PeerLibrary  
 http://blog.peerlibrary.org/
 
 7. Smile! :-) You're a member of PeerLibrary.
