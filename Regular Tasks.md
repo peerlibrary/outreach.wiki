@@ -34,38 +34,24 @@ Responsibilities:
  * While preparing the summary, if you discover anything important we should discuss, add it to the agenda of the next meeting.
  * The best is that you follow all ticket notifications and other notifications from GitHub regularly over the week and write highlights from there into your notes which you then use to create a summary on Monday. So follow things regularly because it is easier.
  * The idea is that at least one person read through (almost) everything which happened in a week so that others do not have to and can rely on that person.
- * If you notice anything which would be of importance for a particular team member, CC them in the ticket or elsewhere direct their attention towards that.
+ * If you notice anything which would be of importance for a particular team member, CC them in the ticket (mention them with @username) or elsewhere direct their attention towards that.
  * [See example](https://lists.sudoroom.org/pipermail/mesh/2013-July/000203.html) from another project.
 
 Volunteers: @ciaobrian (add yourself and help so that work can be split)
 
+## LinkedIn page updates ##
 
+Responsibilities:
+ * Keeping updates on our [LinkedIn page](https://www.linkedin.com/company/peerlibrary) updated with the posts on the blog.
+ * (If you find a way to do this automatically, even better.)
 
+Volunteers: @ciaobrian (add yourself and help so that work can be split)
 
-* Outreach.Blog.Writer.1 + Outreach.Applier = michaelkonrad
+## Blog writer – content highlight ##
 
-* Outreach.Coordinator + Outreach.Applier + Outreach.FundingFinder + Outreach.Research
- = raaswol
+Responsibilities:
+ * Regularly (every ~2 weeks) publish a blog post about an interesting content on PeerLibrary (interesting discussion, interesting collection, interesting publication). So something like "staff pick" on Vimeo.
+ * Research background and other interesting things about the content.
+ * Maybe do an interview of the person who did it or imported it.
 
-* Outreach.Planning = Klarster
-
-* Outreach.Details = gar-bear
-
-* Outreach.Video = subjective ; = mitar ; = camillevilla
-
-**WE NEED:** 
-
-* Outreach.FundingFinder 
-
-* Outreach.Blog.Media.Observe&Post
- 
-* Outreach.Blog.Media.fbManager
-
-* Outreach.Research
-
-
-_**everyone on the team, outreach or dev, can be a conference representative...
-if you'd like this title to be listed on this page, let me know**_
-
-_all of outreach prepares promo materials_
-      
+Volunteers: @michaelkonrad (add yourself and help so that work can be split)
