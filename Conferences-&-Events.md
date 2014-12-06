@@ -190,6 +190,7 @@ OpenCon 2014
 [The Freedom to Innovate Summit](http://freedom2innovate.mit.edu/)
 * 14-15 December 2014
 * Cambridge, MA
+* Attending: Rodrigo
 
 [31st Chaos Communication Congress](https://events.ccc.de/congress/2014/wiki/Main_Page)
 * 27-30 December 2014
@@ -223,6 +224,10 @@ LibrePlanet
 
 [Advancing Research Communication & Scholarship](http://commons.pacificu.edu/arcs/)
 * 26-28 April 2015
+* Philadelphia, PA
+
+[Council of Science Editors 2015](http://www.resourcenter.net/Scripts/4Disapi07.dll/4DCGI/events/516.html?Action=Conference_Detail&ConfID_W=516&)
+* 15-18 May 2015
 * Philadelphia, PA
 
 The Allied Media Conference
