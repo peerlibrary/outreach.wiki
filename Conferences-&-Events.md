@@ -228,6 +228,11 @@ LibrePlanet
 The Allied Media Conference
 * June 2015							
 
+[10th International Conference on Open Repositories (OR2015)](http://www.or2015.net/)
+* 8-11 June 2015 
+* Indianapolis, Indiana
+* Deadline: 30 January 2015: Deadline for submissions
+
 [CERN Workshop on Innovations in Scholarly Communication](http://indico.cern.ch/event/332370/)
 * 17-19 June 2015
 * Geneva, Switzerland
