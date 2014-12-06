@@ -9,7 +9,7 @@ Responsibilities:
  * If you find some event we should go to, add it to [the wiki page](https://github.com/peerlibrary/outreach/wiki/Conferences-&-Events) and open a ticket.
   * If there are multiple deadlines (for session, for travel scholarship, for registration) open ticket for each of them.
  * If you find some funding opportunity, add it to [the wiki page](https://github.com/peerlibrary/outreach/wiki/Funding) and open a ticket.
- * If you see a discussion where you can join the conversation, join it. If you think somebody else from the team should join it, forward to the mailing list and invite the person to join the conversation.
+ * If you see a discussion where you can join the conversation, join it. If you think rsomebody else from the team should join it, forward to the mailing list and invite the person to join the conversation.
  * If you see the opportunity to mention or promote PeerLibrary, do it.
 
 Volunteers: @seehafer (add yourself and help so that work can be split)
@@ -38,6 +38,16 @@ Responsibilities:
  * [See example](https://lists.sudoroom.org/pipermail/mesh/2013-July/000203.html) from another project.
 
 Volunteers: @ciaobrian (add yourself and help so that work can be split)
+
+## Progress feedback ##
+
+Responsibilities:
+ * To help each other make a better use of little time we have to volunteer for the project it is good that we know how well are we able to plan time we spend on each ticket and how well we all individually make the time worth. This is why we are writing in comments in tickets (especially the closing comment) how much time we spend on each ticket.
+ * Follow those reports and collect them in the Google Docs spreadsheet for each team member.
+ * Spreadsheet is organized so that for each team member we have cumulative hours done per week, for each week.
+ * In this way everyone can see how much they are contributing and better plan for future tasks.
+
+Volunteers: nobody yet (add yourself!)
 
 ## LinkedIn page updates ##
 
