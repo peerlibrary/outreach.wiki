@@ -20,6 +20,10 @@ http://blog.peerlibrary.org/
 
 6. Smile! :-) You're a member of PeerLibrary.  
 
+*LATER*
+7. Fill in your bio. Feel free to use myself as an example. Be sure to add a list of skills you have/bring to the project.
+https://docs.google.com/a/berkeley.edu/document/d/1_9_pxxMkQKzB67iftP1ax_I53Bisw_1jz9Buzh2Ve-I/edit#
+
 Also, see our contributors guide for more information and various ways you can get involved in the development.  
 https://github.com/peerlibrary/peerlibrary/blob/development/CONTRIBUTING.md
 
