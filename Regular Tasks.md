@@ -48,7 +48,7 @@ Responsibilities:
  * Spreadsheet is organized so that for each team member we have cumulative hours done per week, for each week.
  * In this way everyone can see how much they are contributing and better plan for future tasks.
 
-Volunteers: nobody yet (add yourself!)
+Volunteers: @raaswol (add yourself and help so that work can be split)
 
 ## LinkedIn page updates ##
 
