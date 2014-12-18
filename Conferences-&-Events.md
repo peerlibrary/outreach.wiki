@@ -201,9 +201,13 @@ OpenCon 2014
 * Oxford, UK
 
 [ALA Midwinter Conference] (http://alamw15.ala.org/scheduler) 
-* January 29 - February 2, 2015 
+* January 29 - February 2 2015 
 * SPARC and ACRL Annual Forum on Jan 31
 * Chicago, IL
+
+[FOSDEM 2015](https://fosdem.org/2015/)
+* January 31 - February 1 2015
+* Brussels, Belgium
 
 code4lib 2015
 * 9-12 February 2015
