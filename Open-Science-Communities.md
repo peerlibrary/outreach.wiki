@@ -21,6 +21,7 @@ _List of open science communities. Feel free to add any which we should follow a
 
 * http://river-valley.zeeba.tv/
 * http://roguescholar.org/
+* open-here.org
 
 ## Meetups ##
 
