@@ -20,6 +20,7 @@ _List of open science communities. Feel free to add any which we should follow a
 ## Other ##
 
 * http://river-valley.zeeba.tv/
+* http://roguescholar.org/
 
 ## Meetups ##
 
