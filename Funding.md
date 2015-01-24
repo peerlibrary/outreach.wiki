@@ -45,6 +45,7 @@ Horizon 2020
 * [Bill & Melinda Gates Foundation](http://www.gatesfoundation.org/)
  * Global Libraries: http://www.gatesfoundation.org/What-We-Do/Global-Development/Global-Libraries#bodyregion_0_interiorarticle_0
 * [The Calvin K. Kazanjian Economics Foundation](http://www.kazanjian.org/)
+* [Google.org](http://google.org/global-impact-awards/#tab=awardee-tab-education)
 
 **_potential_ funding sources...let's look into these further**
 
