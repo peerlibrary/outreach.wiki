@@ -227,6 +227,11 @@ LibrePlanet
 * 14-16 April 2015
 * Porto, Portugal
 
+[2015 Paris Assembly:
+Connecting Open Research, Open Education and Open Social Impact](http://sagebase.org/sage-paris-assembly-2015/)
+* April 16-18, 2015
+* Paris, France
+
 [Advancing Research Communication & Scholarship](http://commons.pacificu.edu/arcs/)
 * 26-28 April 2015
 * Philadelphia, PA
