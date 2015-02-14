@@ -199,6 +199,7 @@ OpenCon 2014
 [FORCE2015](https://www.force11.org/meetings/force2015) (Successor of Beyond the PDF conference)
 * 12-13 January 2015
 * Oxford, UK
+* Attending: Rachel
 
 [ALA Midwinter Conference] (http://alamw15.ala.org/scheduler) 
 * January 29 - February 2 2015 
