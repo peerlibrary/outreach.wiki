@@ -1,15 +1,17 @@
-_The template you can use to onboard a new outreach development member._
+_The template you can use to onboard a new development member._
 
-1. This is important. Tell us your GitHub username. Or create one if you don't already have it (http://github.com/). We'll be adding you to the GitHub team shortly. Be sure to confirm :-).
+Welcome to the PeerLibrary development team.
 
+1. This is important. Tell us your GitHub username. Or create one if you don't already have it (http://github.com/). We'll be adding you to the GitHub team shortly. Be sure to confirm :-).  
+  
 2. Join the *dev* mailing list (and *outreach* or *news* if you like):  
 http://lists.peerlibrary.org/lists/subscribe/dev
 
 3. Explore development tickets, wiki, etc. to get an idea of what you'd like to be involved with if you don't know already. Email me back if we haven't discussed it yet. See milestones and roadmap we have.  
-https://github.com/peerlibrary/development  
+https://github.com/peerlibrary/peerlibrary  
 https://github.com/peerlibrary/peerlibrary/milestones
 
-4. Read our code of conduct or principles.  
+4. Read our code of conduct or principles.    
 https://github.com/peerlibrary/peerlibrary/wiki/Code-of-Conduct  
 https://github.com/peerlibrary/peerlibrary/wiki/Principles
 
