@@ -251,3 +251,7 @@ The Allied Media Conference
 [CERN Workshop on Innovations in Scholarly Communication](http://indico.cern.ch/event/332370/)
 * 17-19 June 2015
 * Geneva, Switzerland
+
+Force2016
+* 17-19 April 2016
+* Portland, Oregon
